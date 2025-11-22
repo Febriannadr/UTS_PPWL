@@ -7,9 +7,9 @@
         <div class="d-flex align-items-end row">
           <div class="col-sm-7">
             <div class="card-body">
-              <h5 class="card-title text-primary">Selamat Datang {{ Auth::user()->name }} 🎉</h5>
+              <h5 class="card-title text-primary">“Selamat datang di halaman Dashboard UTS PPWL.” 🎉</h5>
               <p class="mb-4">
-                selamat bekerja <span class="fw-bold"></span> nikmati harimu dengan lebih baik
+                selamat mengerjakan <span class="fw-bold"></span> dan semoga berjalan dengan lancar
               </p>
 
               <a href="javascript:;" class="btn btn-sm btn-outline-primary">lihat data</a>
